@@ -2,6 +2,21 @@
 
 Software developer focused on Minecraft server plugins (**Paper** / **Folia**), Java backend systems, and web/Discord tooling.
 
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Paper_%2F_Folia-1f6feb?style=flat-square" alt="Paper / Folia" />
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white" alt="Bun" />
+</p>
+
+### Focus Areas
+
+- Multi-version **Paper** & **Folia** plugin architecture with region-safe scheduling
+- High-throughput SQLite (WAL) / MySQL persistence and lightweight GUI workflows
+- Discord bots, cross-server sync bridges, and developer tooling
+
 ### Tech Stack
 
 - **Backend & Plugins:** Java, Paper / Folia API, Maven, SQLite, MySQL
